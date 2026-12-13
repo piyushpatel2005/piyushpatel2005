@@ -9,7 +9,7 @@ With an extensive background in Data Engineering and AI space, I bring solid tec
 - **Devops Tools:** Terraform, Docker, Kubernetes, Github Actions, Gitlab CI, Jenkins
 - **Cloud Platforms:** GCP, AWS
 - **Data Engineering Frameworks & Databases:** BigQuery, Snowflake, Hive, Presto, MySQL, MongoDB, Apache Spark, Databricks, Kafka, Spark Streaming, Flink, Apache Beam, Dataflow, Airflow, Oozie, Cloudera, YARN, Sqoop
-- **Data Science & AI:** Proficient in Machine Learning concepts, Data Analytics, NLP and Image Processing
+- **Data Science & AI:** ML concepts, Pytorch, Tensorflow, AWS Bedrock, SageMaker, Autonomous AI Agents
 
 ## Projects 📚
 
